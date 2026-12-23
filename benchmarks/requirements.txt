@@ -1,0 +1,6 @@
+# Tested with Python 3.12 on Linux x86_64. Install a CPU or CUDA torch build first.
+gymnasium==1.4.0
+mujoco==3.8.1
+numpy>=1.24,<3
+torch==2.11.0
+av==15.1.0

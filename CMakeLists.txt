@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(coarm7_mujoco)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY assets scenes DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS ros2/bridge.py viewer.py DESTINATION lib/${PROJECT_NAME})
+install(FILES sim.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

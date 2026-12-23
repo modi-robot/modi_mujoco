@@ -1,0 +1,22 @@
+<mujoco model="CoArm7">
+  <include file="../assets/robot.xml"/>
+  <compiler meshdir="../assets"/>
+  <statistic extent="1.77" center="0.18 0.065 0.51"/>
+  <visual>
+    <global azimuth="158" elevation="-26" fovy="32" offwidth="1280" offheight="800"/>
+    <quality shadowsize="2048" offsamples="2"/>
+    <map znear="0.008" zfar="24" fogstart="2.2" fogend="6"/>
+    <headlight ambient=".33 .35 .4" diffuse=".38 .42 .48" specular=".24 .24 .24"/>
+    <rgba haze=".12 .16 .22 1" fog=".12 .16 .22 1"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".05 .07 .13" rgb2=".18 .24 .32" width="128" height="768"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".142 .175 .222" rgb2=".12 .15 .192" width="256" height="256"/>
+    <material name="ground" texture="grid" texrepeat="2 2" texuniform="true" specular=".03"/>
+  </asset>
+  <worldbody>
+    <geom name="floor" type="plane" size="0 0 .1" pos="0 0 -.001" material="ground"/>
+    <light pos="1.8 -1.4 3" dir="-.5 .38 -1" diffuse=".64 .6 .55" specular=".36 .36 .36" cutoff="38" castshadow="true"/>
+    <light pos="-.8 1.1 1.9" dir=".6 -.46 -.85" diffuse=".4 .46 .57" specular=".22 .26 .32" castshadow="false" cutoff="72"/>
+  </worldbody>
+</mujoco>

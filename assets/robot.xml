@@ -1,0 +1,297 @@
+<mujoco model="CoArm7">
+  <!--由 tools/build_mjcf.py 生成，几何参数请在 coarm7_description 修改。-->
+  <compiler angle="radian" eulerseq="XYZ" inertiafromgeom="false" fusestatic="false" />
+  <option timestep="0.001" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" tolerance="1e-10" cone="elliptic" />
+  <asset>
+    <mesh name="base_link" file="meshes/base_link.STL" scale="1 1 1" />
+    <mesh name="L_base_link" file="meshes/L_base_link.STL" scale="1 1 1" />
+    <mesh name="L_Link1" file="meshes/L_Link1.STL" scale="1 1 1" />
+    <mesh name="L_Link2" file="meshes/L_Link2.obj" scale="1 1 1" />
+    <mesh name="L_Link3" file="meshes/L_Link3.STL" scale="1 1 1" />
+    <mesh name="L_Link4" file="meshes/L_Link4.obj" scale="1 1 1" />
+    <mesh name="L_Link5" file="meshes/L_Link5.STL" scale="1 1 1" />
+    <mesh name="L_Link6" file="meshes/L_Link6.obj" scale="1 1 1" />
+    <mesh name="L_Link7" file="meshes/L_Link7.obj" scale="1 1 1" />
+    <mesh name="L_Link8" file="meshes/L_Link8.STL" scale="1 1 1" />
+    <mesh name="L_4C2_base_link" file="meshes/L_4C2_base_link.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_1" file="meshes/L_4C2_l_1.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_3" file="meshes/L_4C2_l_3.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_4" file="meshes/L_4C2_l_4.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_1" file="meshes/L_4C2_r_1.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_3" file="meshes/L_4C2_r_3.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_4" file="meshes/L_4C2_r_4.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_2_base" file="meshes/L_4C2_l_2_base.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_2" file="meshes/L_4C2_l_2.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_22" file="meshes/L_4C2_l_22.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_2_base" file="meshes/L_4C2_r_2_base.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_2" file="meshes/L_4C2_r_2.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_22" file="meshes/L_4C2_r_22.STL" scale="1 1 1" />
+    <mesh name="R_base_link" file="meshes/R_base_link.STL" scale="1 1 1" />
+    <mesh name="R_Link1" file="meshes/R_Link1.STL" scale="1 1 1" />
+    <mesh name="R_Link2" file="meshes/R_Link2.obj" scale="1 1 1" />
+    <mesh name="R_Link3" file="meshes/R_Link3.STL" scale="1 1 1" />
+    <mesh name="R_Link4" file="meshes/R_Link4.obj" scale="1 1 1" />
+    <mesh name="R_Link5" file="meshes/R_Link5.STL" scale="1 1 1" />
+    <mesh name="R_Link6" file="meshes/R_Link6.obj" scale="1 1 1" />
+    <mesh name="R_Link7" file="meshes/R_Link7.obj" scale="1 1 1" />
+    <mesh name="R_Link8" file="meshes/R_Link8.STL" scale="1 1 1" />
+    <mesh name="R_4C2_base_link" file="meshes/R_4C2_base_link.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_1" file="meshes/R_4C2_l_1.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_3" file="meshes/R_4C2_l_3.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_4" file="meshes/R_4C2_l_4.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_1" file="meshes/R_4C2_r_1.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_3" file="meshes/R_4C2_r_3.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_4" file="meshes/R_4C2_r_4.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_2_base" file="meshes/R_4C2_l_2_base.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_2" file="meshes/R_4C2_l_2.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_22" file="meshes/R_4C2_l_22.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_2_base" file="meshes/R_4C2_r_2_base.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_2" file="meshes/R_4C2_r_2.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_22" file="meshes/R_4C2_r_22.STL" scale="1 1 1" />
+    <texture name="cap_finish" type="2d" builtin="checker" rgb2=".90 .90 .90" rgb1=".05 .05 .05" width="32" height="32" />
+    <material name="arm_white" rgba=".90 .90 .90 1" specular=".22" shininess=".52" />
+    <material name="arm_caps" texture="cap_finish" rgba="1 1 1 1" specular=".13" shininess=".42" />
+  </asset>
+  <worldbody>
+    <body name="coarm7_root" gravcomp="1">
+      <body name="base_link" gravcomp="1" pos="0 0 0" euler="0 0 0">
+        <inertial mass="9.9244" pos="8.7116E-07 4.6267E-07 0.28378" fullinertia="0.27317 0.24494 0.096423 -6.34309999937317e-08 -1.2392e-10 -5.3598e-11" />
+        <geom name="base_link" type="mesh" mesh="base_link" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 -1.5707963267948966" />
+        <body name="L_base_link" gravcomp="1" pos="0 0.0989999999999357 0.81" euler="-1.5707963267948966 0 0">
+          <inertial mass="0.73359212766148" pos="3.77968588879223E-08 0.000776134287547061 -1.04097066244702E-08" fullinertia="0.000976406984547037 0.00113225614180258 0.000935500809205801 -4.8786749682457e-10 7.21032597986126e-10 4.8043860591839e-11" />
+          <geom name="L_base_link" type="mesh" mesh="L_base_link" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+          <body name="L_Link1" gravcomp="1" pos="0 0 0" euler="0 0 0">
+            <joint type="hinge" name="L_joint1" axis="0 0 1" range="-3.071779 3.071779" limited="true" damping=".12" armature=".032" />
+            <inertial mass="1.122952" pos="0.000057 0.003955 0.107952" fullinertia="0.001253 0.001201 0.001061 -1e-06 -2e-06 -6e-06" />
+            <geom name="L_Link1" type="mesh" mesh="L_Link1" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+            <body name="L_Link2" gravcomp="1" pos="0 0 0.116" euler="1.5708 0 0">
+              <joint type="hinge" name="L_joint2" axis="0 0 1" range="-1.850049 1.500983" limited="true" damping=".12" armature=".032" />
+              <inertial mass="1.042649" pos="-0.000475 0.096763 -0.000314" fullinertia="0.00263 0.001109 0.002195 2e-05 0 3.9e-05" />
+              <geom name="L_Link2" type="mesh" mesh="L_Link2" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+              <body name="L_Link3" gravcomp="1" pos="0 0 0" euler="-1.5708 0 0">
+                <joint type="hinge" name="L_joint3" axis="0 0 1" range="-3.071779 3.071779" limited="true" damping=".12" armature=".032" />
+                <inertial mass="1.126888" pos="-0.001640 0.003233 0.248722" fullinertia="0.002615 0.002359 0.001089 7e-06 5.5e-05 9.4e-05" />
+                <geom name="L_Link3" type="mesh" mesh="L_Link3" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                <body name="L_Link4" gravcomp="1" pos="0 0 0.27" euler="1.5708 0 0">
+                  <joint type="hinge" name="L_joint4" axis="0 0 1" range="-2.216568 0.977384" limited="true" damping=".12" armature=".032" />
+                  <inertial mass="0.751419" pos="-0.002316 0.092871 0.000671" fullinertia="0.002832 0.000838 0.002433 6.8e-05 2e-06 -4.8e-05" />
+                  <geom name="L_Link4" type="mesh" mesh="L_Link4" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                  <body name="L_Link5" gravcomp="1" pos="0 0 0" euler="-1.5708 0 0">
+                    <joint type="hinge" name="L_joint5" axis="0 0 1" range="-3.071779 3.071779" limited="true" damping=".12" armature=".032" />
+                    <inertial mass="0.55153882" pos="-0.00471983 -0.00002432 0.20107031" fullinertia="0.0004218 0.000459 0.00039 0 -1.9e-05 0" />
+                    <geom name="L_Link5" type="mesh" mesh="L_Link5" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                    <body name="L_Link6" gravcomp="1" pos="0 0 0.208" euler="1.5708 0 0">
+                      <joint type="hinge" name="L_joint6" axis="0 0 1" range="-1.082104 1.082104" limited="true" damping=".12" armature=".032" />
+                      <inertial mass="0.578328" pos="0.004498 0.058395 0.000054" fullinertia="0.00071 0.000515 0.000616 2.9e-05 0 1e-06" />
+                      <geom name="L_Link6" type="mesh" mesh="L_Link6" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                      <body name="L_Link7" gravcomp="1" pos="0 0.069 0" euler="1.5708 0 1.5708">
+                        <joint type="hinge" name="L_joint7" axis="0 0 1" range="-1.082104 1.082104" limited="true" damping=".12" armature=".032" />
+                        <inertial mass="0.283076" pos="0.046209 0.000653 -0.001326" fullinertia="0.00034 0.000385 0.000289 3e-06 -6e-06 0" />
+                        <geom name="L_Link7" type="mesh" mesh="L_Link7" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                        <body name="L_Link8" gravcomp="1" pos="0.0755 0 0" euler="0 1.5708 0">
+                          <inertial mass="0.22231" pos="9.1827E-05 0.00017079 -0.013039" fullinertia="7.7864e-05 7.8324e-05 0.0001385 3.6098e-09 2.9757e-08 3.3305e-08" />
+                          <geom name="L_Link8" type="mesh" mesh="L_Link8" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                          <body name="L_4C2_base_link" gravcomp="1" pos="0 0 0" euler="0 0 1.5707963267948966">
+                            <inertial mass="0.140444897200041" pos="-0.000279914017370371 -0.00136388975709342 0.0454405321552947" fullinertia="0.000134700526168137 0.000112410442569018 4.3061639725763e-05 5.43046128078362e-09 -1.75914264262357e-07 7.03287300135695e-07" />
+                            <geom name="L_4C2_base_link" type="mesh" mesh="L_4C2_base_link" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                            <body name="L_4C2_l_1" gravcomp="1" pos="0.0125 -0.04 0.079" euler="0 -1.5707963267949 0">
+                              <joint type="hinge" name="L_4C2_l_1_joint" axis="0 0 1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                              <inertial mass="0.00617963289619017" pos="0.0156215137398263 -0.0050417359599287 0.0124819426709754" fullinertia="4.07944812960879e-07 1.49528388713135e-06 1.38354940092284e-06 3.91735813509413e-07 -1.74313318642975e-09 5.6256255993591e-10" />
+                              <geom name="L_4C2_l_1" type="mesh" mesh="L_4C2_l_1" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="L_4C2_l_3" gravcomp="1" pos="0.0399698636475022 -0.0129000000000021 0.0035" euler="0 0 0">
+                                <joint type="hinge" name="L_4C2_l_3_joint" axis="0 0 -1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.0123384357863002" pos="0.0113944809406996 0.0119461150483645 0.00900000319369321" fullinertia="4.43017283172852e-07 1.18456287524997e-06 1.12952426068206e-06 -1.02950406000669e-07 1.99358964695598e-13 8.23783433046901e-14" />
+                                <geom name="L_4C2_l_3" type="mesh" mesh="L_4C2_l_3" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" priority="1" solref=".005 1" solimp=".985 .998 .001" />
+                                <body name="L_4C2_l_4" gravcomp="1" pos="0.00199999999999997 0.00999999999999995 0" euler="0 0 0">
+                                  <inertial mass="0.000148824783822917" pos="5.68989300120393E-16 3.31679128606766E-15 0.00899999999999999" fullinertia="4.10722561801027e-09 4.10722561801027e-09 7.28677424320008e-11 -3.79410540975098e-28 1.02579970234244e-27 1.05790551675531e-26" />
+                                  <geom name="L_4C2_l_4" type="mesh" mesh="L_4C2_l_4" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                                <body name="L_4C2_ee_link_2" gravcomp="1" pos="0.0284995000000011 0.0179009999999986 0.009" euler="-1.5707963267949 0 0">
+                                  <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="L_4C2_r_1" gravcomp="1" pos="0.0125 0.04 0.079" euler="0 -1.5707963267949 0">
+                              <joint type="hinge" name="L_4C2_r_1_joint" axis="0 0 -1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                              <inertial mass="0.00617963289619018" pos="0.0156215137398263 0.00504173595992871 0.0125180573290246" fullinertia="4.07944812960879e-07 1.49528388713135e-06 1.38354940092284e-06 -3.91735813509413e-07 1.74313318642964e-09 5.62562559936376e-10" />
+                              <geom name="L_4C2_r_1" type="mesh" mesh="L_4C2_r_1" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="L_4C2_r_3" gravcomp="1" pos="0.0399698636475022 0.0129000000000021 0.0035" euler="0 0 0">
+                                <joint type="hinge" name="L_4C2_r_3_joint" axis="0 0 1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.0123384357863002" pos="0.0113944809406996 -0.0119461150483656 0.00899999680630532" fullinertia="4.43017283172853e-07 1.18456287524997e-06 1.12952426068206e-06 1.0295040600067e-07 -1.9935896331327e-13 8.23783429014466e-14" />
+                                <geom name="L_4C2_r_3" type="mesh" mesh="L_4C2_r_3" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" priority="1" solref=".005 1" solimp=".985 .998 .001" />
+                                <body name="L_4C2_r_4" gravcomp="1" pos="0.00200000000000099 -0.0100000000000021 0" euler="0 0 0">
+                                  <inertial mass="0.000148824783822918" pos="0 -6.93889390390723E-18 0.00899999999999998" fullinertia="4.1072256180103e-09 4.1072256180103e-09 7.28677424320012e-11 1.65168540891555e-27 1.87947473616634e-27 3.55089785786176e-28" />
+                                  <geom name="L_4C2_r_4" type="mesh" mesh="L_4C2_r_4" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                                <body name="L_4C2_ee_link_3" gravcomp="1" pos="0.0284995000000011 -0.017901000000003 0.009" euler="1.5707963267949 0 0">
+                                  <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="L_4C2_l_2_base" gravcomp="1" pos="0.0125 -0.03 0.081" euler="0 -1.5707963267949 0">
+                              <inertial mass="0.000523674592701008" pos="1.94289029309402E-16 -2.77555756156289E-17 0.0124577241215472" fullinertia="3.07347148157248e-08 3.07347148157248e-08 7.12500693959128e-10 2.19812746469661e-26 -1.59367038866359e-23 -2.61747580820118e-24" />
+                              <geom name="L_4C2_l_2_base" type="mesh" mesh="L_4C2_l_2_base" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="L_4C2_l_2" gravcomp="1" pos="0 0 0" euler="0 0 0">
+                                <joint type="hinge" name="L_4C2_l_2_joint" axis="0 0 1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.0099930556793867" pos="0.0155770233442997 -0.0050273784123434 0.0125213762823325" fullinertia="4.94111099432183e-07 1.6688612137276e-06 1.51481404273527e-06 4.23227083308312e-07 1.48262486569207e-09 -4.78536622703957e-10" />
+                                <geom name="L_4C2_l_2" type="mesh" mesh="L_4C2_l_2" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                <body name="L_4C2_l_22" gravcomp="1" pos="0.0399698636475022 -0.0129000000000021 0.00349999999999996" euler="0 0 0">
+                                  <inertial mass="8.54177946949224E-05" pos="5.68989300120393E-16 3.31679128606766E-15 0.00163842870645384" fullinertia="2.59962892708364e-10 2.59962892708364e-10 3.91214878796927e-10 -3.92054482450108e-27 2.9153138645325e-25 -9.17180896517267e-26" />
+                                  <geom name="L_4C2_l_22" type="mesh" mesh="L_4C2_l_22" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="L_4C2_r_2_base" gravcomp="1" pos="0.012 0.0300000000000004 0.0809999999999998" euler="0 -1.5707963267949 0">
+                              <inertial mass="0.000523674592701011" pos="-1.38777878078145E-17 3.46944695195361E-18 0.0119577241215471" fullinertia="3.0734714815725e-08 3.0734714815725e-08 7.12500693959128e-10 -3.98073805558351e-27 3.14628716315684e-24 -1.10686498667735e-23" />
+                              <geom name="L_4C2_r_2_base" type="mesh" mesh="L_4C2_r_2_base" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="L_4C2_r_2" gravcomp="1" pos="0 0 0" euler="0 0 0">
+                                <joint type="hinge" name="L_4C2_r_2_joint" axis="0 0 -1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.00999305567938671" pos="0.0155770233442998 0.00502737841234303 0.0119786237176675" fullinertia="4.94111099432183e-07 1.6688612137276e-06 1.51481404273527e-06 -4.23227083308313e-07 -1.48262486568997e-09 -4.7853662270353e-10" />
+                                <geom name="L_4C2_r_2" type="mesh" mesh="L_4C2_r_2" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                <body name="L_4C2_r_22" gravcomp="1" pos="0.0399698636475034 0.0128999999999996 0.00299999999999999" euler="0 0 0">
+                                  <inertial mass="3.16362202573787E-05" pos="7.7715611723761E-16 5.05151476204446E-15 0.00173842870645385" fullinertia="9.62825528549496e-11 9.62825528549496e-11 1.44894399554417e-10 1.33910321952629e-26 -1.08152638299971e-25 -4.00987167497571e-26" />
+                                  <geom name="L_4C2_r_22" type="mesh" mesh="L_4C2_r_22" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="L_4C2_ee_link_1" gravcomp="1" pos="0 0 0.097001" euler="0 0 0">
+                              <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                            </body>
+                            <body name="L_4C2_ee_link_4" gravcomp="1" pos="0 0 0.147469863647503" euler="0 0 0">
+                              <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                              <site name="L_tcp" size=".004" rgba="0 0 0 0" />
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="R_base_link" gravcomp="1" pos="0 -0.0990000000000644 0.81" euler="1.5707963267948966 0 0">
+          <inertial mass="0.73359212766148" pos="-3.77968589037374E-08 -0.000776134287547054 -1.04097066383479E-08" fullinertia="0.000976406984547038 0.00113225614180258 0.000935500809205801 -4.87867496823303e-10 -7.21032598009054e-10 -4.80438606114316e-11" />
+          <geom name="R_base_link" type="mesh" mesh="R_base_link" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+          <body name="R_Link1" gravcomp="1" pos="0 0 0" euler="0 0 0">
+            <joint type="hinge" name="R_joint1" axis="0 0 1" range="-3.071779 3.071779" limited="true" damping=".12" armature=".032" />
+            <inertial mass="1.122952" pos="0.000057 0.003955 0.107952" fullinertia="0.001253 0.001201 0.001061 -1e-06 -2e-06 -6e-06" />
+            <geom name="R_Link1" type="mesh" mesh="R_Link1" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+            <body name="R_Link2" gravcomp="1" pos="0 0 0.116" euler="1.5708 0 0">
+              <joint type="hinge" name="R_joint2" axis="0 0 -1" range="-1.500983 1.850049" limited="true" damping=".12" armature=".032" />
+              <inertial mass="1.042649" pos="-0.000475 0.096763 -0.000314" fullinertia="0.00263 0.001109 0.002195 2e-05 0 3.9e-05" />
+              <geom name="R_Link2" type="mesh" mesh="R_Link2" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+              <body name="R_Link3" gravcomp="1" pos="0 0 0" euler="-1.5708 0 0">
+                <joint type="hinge" name="R_joint3" axis="0 0 1" range="-3.071779 3.071779" limited="true" damping=".12" armature=".032" />
+                <inertial mass="1.126888" pos="-0.001640 0.003233 0.248722" fullinertia="0.002615 0.002359 0.001089 7e-06 5.5e-05 9.4e-05" />
+                <geom name="R_Link3" type="mesh" mesh="R_Link3" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                <body name="R_Link4" gravcomp="1" pos="0 0 0.27" euler="1.5708 0 0">
+                  <joint type="hinge" name="R_joint4" axis="0 0 -1" range="-0.977384 2.216568" limited="true" damping=".12" armature=".032" />
+                  <inertial mass="0.751419" pos="-0.002316 0.092871 0.000671" fullinertia="0.002832 0.000838 0.002433 6.8e-05 2e-06 -4.8e-05" />
+                  <geom name="R_Link4" type="mesh" mesh="R_Link4" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                  <body name="R_Link5" gravcomp="1" pos="0 0 0" euler="-1.5708 0 0">
+                    <joint type="hinge" name="R_joint5" axis="0 0 1" range="-3.071779 3.071779" limited="true" damping=".12" armature=".032" />
+                    <inertial mass="0.55153882" pos="0.00471983 0.00002432 0.20107031" fullinertia="0.0004218 0.000459 0.00039 0 1.9e-05 0" />
+                    <geom name="R_Link5" type="mesh" mesh="R_Link5" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                    <body name="R_Link6" gravcomp="1" pos="0 0 0.208" euler="1.5708 0 0">
+                      <joint type="hinge" name="R_joint6" axis="0 0 -1" range="-1.082104 1.082104" limited="true" damping=".12" armature=".032" />
+                      <inertial mass="0.578328" pos="-0.004498 0.058395 -0.000054" fullinertia="0.00071 0.000515 0.000616 -2.9e-05 0 -1e-06" />
+                      <geom name="R_Link6" type="mesh" mesh="R_Link6" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                      <body name="R_Link7" gravcomp="1" pos="0 0.069 0" euler="-1.5708 0 1.5708">
+                        <joint type="hinge" name="R_joint7" axis="0 0 -1" range="-1.082104 1.082104" limited="true" damping=".12" armature=".032" />
+                        <inertial mass="0.283076" pos="0.046209 0.000653 -0.001326" fullinertia="0.00034 0.000385 0.000289 3e-06 -6e-06 0" />
+                        <geom name="R_Link7" type="mesh" mesh="R_Link7" material="arm_caps" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                        <body name="R_Link8" gravcomp="1" pos="0.0755 0 0" euler="0 1.5708 0">
+                          <inertial mass="0.22231" pos="-9.1827E-05 -0.00017079 -0.013039" fullinertia="7.7864e-05 7.8324e-05 0.0001385 3.6098e-09 -2.9757e-08 -3.3305e-08" />
+                          <geom name="R_Link8" type="mesh" mesh="R_Link8" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                          <body name="R_4C2_base_link" gravcomp="1" pos="0 0 0" euler="0 0 1.5707963267948966">
+                            <inertial mass="0.140444897200041" pos="-0.000279914017370371 -0.00136388975709342 0.0454405321552947" fullinertia="0.000134700526168137 0.000112410442569018 4.3061639725763e-05 5.43046128078362e-09 -1.75914264262357e-07 7.03287300135695e-07" />
+                            <geom name="R_4C2_base_link" type="mesh" mesh="R_4C2_base_link" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                            <body name="R_4C2_l_1" gravcomp="1" pos="0.0125 -0.04 0.079" euler="0 -1.5707963267949 0">
+                              <joint type="hinge" name="R_4C2_l_1_joint" axis="0 0 1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                              <inertial mass="0.00617963289619017" pos="0.0156215137398263 -0.0050417359599287 0.0124819426709754" fullinertia="4.07944812960879e-07 1.49528388713135e-06 1.38354940092284e-06 3.91735813509413e-07 -1.74313318642975e-09 5.6256255993591e-10" />
+                              <geom name="R_4C2_l_1" type="mesh" mesh="R_4C2_l_1" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="R_4C2_l_3" gravcomp="1" pos="0.0399698636475022 -0.0129000000000021 0.0035" euler="0 0 0">
+                                <joint type="hinge" name="R_4C2_l_3_joint" axis="0 0 -1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.0123384357863002" pos="0.0113944809406996 0.0119461150483645 0.00900000319369321" fullinertia="4.43017283172852e-07 1.18456287524997e-06 1.12952426068206e-06 -1.02950406000669e-07 1.99358964695598e-13 8.23783433046901e-14" />
+                                <geom name="R_4C2_l_3" type="mesh" mesh="R_4C2_l_3" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" priority="1" solref=".005 1" solimp=".985 .998 .001" />
+                                <body name="R_4C2_l_4" gravcomp="1" pos="0.00199999999999997 0.00999999999999995 0" euler="0 0 0">
+                                  <inertial mass="0.000148824783822917" pos="5.68989300120393E-16 3.31679128606766E-15 0.00899999999999999" fullinertia="4.10722561801027e-09 4.10722561801027e-09 7.28677424320008e-11 -3.79410540975098e-28 1.02579970234244e-27 1.05790551675531e-26" />
+                                  <geom name="R_4C2_l_4" type="mesh" mesh="R_4C2_l_4" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                                <body name="R_4C2_ee_link_2" gravcomp="1" pos="0.0284995000000011 0.0179009999999986 0.009" euler="-1.5707963267949 0 0">
+                                  <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="R_4C2_r_1" gravcomp="1" pos="0.0125 0.04 0.079" euler="0 -1.5707963267949 0">
+                              <joint type="hinge" name="R_4C2_r_1_joint" axis="0 0 -1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                              <inertial mass="0.00617963289619018" pos="0.0156215137398263 0.00504173595992871 0.0125180573290246" fullinertia="4.07944812960879e-07 1.49528388713135e-06 1.38354940092284e-06 -3.91735813509413e-07 1.74313318642964e-09 5.62562559936376e-10" />
+                              <geom name="R_4C2_r_1" type="mesh" mesh="R_4C2_r_1" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="R_4C2_r_3" gravcomp="1" pos="0.0399698636475022 0.0129000000000021 0.0035" euler="0 0 0">
+                                <joint type="hinge" name="R_4C2_r_3_joint" axis="0 0 1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.0123384357863002" pos="0.0113944809406996 -0.0119461150483656 0.00899999680630532" fullinertia="4.43017283172853e-07 1.18456287524997e-06 1.12952426068206e-06 1.0295040600067e-07 -1.9935896331327e-13 8.23783429014466e-14" />
+                                <geom name="R_4C2_r_3" type="mesh" mesh="R_4C2_r_3" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" priority="1" solref=".005 1" solimp=".985 .998 .001" />
+                                <body name="R_4C2_r_4" gravcomp="1" pos="0.00200000000000099 -0.0100000000000021 0" euler="0 0 0">
+                                  <inertial mass="0.000148824783822918" pos="0 -6.93889390390723E-18 0.00899999999999998" fullinertia="4.1072256180103e-09 4.1072256180103e-09 7.28677424320012e-11 1.65168540891555e-27 1.87947473616634e-27 3.55089785786176e-28" />
+                                  <geom name="R_4C2_r_4" type="mesh" mesh="R_4C2_r_4" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                                <body name="R_4C2_ee_link_3" gravcomp="1" pos="0.0284995000000011 -0.017901000000003 0.009" euler="1.5707963267949 0 0">
+                                  <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="R_4C2_l_2_base" gravcomp="1" pos="0.0125 -0.03 0.081" euler="0 -1.5707963267949 0">
+                              <inertial mass="0.000523674592701008" pos="1.94289029309402E-16 -2.77555756156289E-17 0.0124577241215472" fullinertia="3.07347148157248e-08 3.07347148157248e-08 7.12500693959128e-10 2.19812746469661e-26 -1.59367038866359e-23 -2.61747580820118e-24" />
+                              <geom name="R_4C2_l_2_base" type="mesh" mesh="R_4C2_l_2_base" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="R_4C2_l_2" gravcomp="1" pos="0 0 0" euler="0 0 0">
+                                <joint type="hinge" name="R_4C2_l_2_joint" axis="0 0 1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.0099930556793867" pos="0.0155770233442997 -0.0050273784123434 0.0125213762823325" fullinertia="4.94111099432183e-07 1.6688612137276e-06 1.51481404273527e-06 4.23227083308312e-07 1.48262486569207e-09 -4.78536622703957e-10" />
+                                <geom name="R_4C2_l_2" type="mesh" mesh="R_4C2_l_2" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                <body name="R_4C2_l_22" gravcomp="1" pos="0.0399698636475022 -0.0129000000000021 0.00349999999999996" euler="0 0 0">
+                                  <inertial mass="8.54177946949224E-05" pos="5.68989300120393E-16 3.31679128606766E-15 0.00163842870645384" fullinertia="2.59962892708364e-10 2.59962892708364e-10 3.91214878796927e-10 -3.92054482450108e-27 2.9153138645325e-25 -9.17180896517267e-26" />
+                                  <geom name="R_4C2_l_22" type="mesh" mesh="R_4C2_l_22" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="R_4C2_r_2_base" gravcomp="1" pos="0.012 0.0300000000000004 0.0809999999999998" euler="0 -1.5707963267949 0">
+                              <inertial mass="0.000523674592701011" pos="-1.38777878078145E-17 3.46944695195361E-18 0.0119577241215471" fullinertia="3.0734714815725e-08 3.0734714815725e-08 7.12500693959128e-10 -3.98073805558351e-27 3.14628716315684e-24 -1.10686498667735e-23" />
+                              <geom name="R_4C2_r_2_base" type="mesh" mesh="R_4C2_r_2_base" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                              <body name="R_4C2_r_2" gravcomp="1" pos="0 0 0" euler="0 0 0">
+                                <joint type="hinge" name="R_4C2_r_2_joint" axis="0 0 -1" range="0 0.864" limited="true" damping=".09" armature=".00055" />
+                                <inertial mass="0.00999305567938671" pos="0.0155770233442998 0.00502737841234303 0.0119786237176675" fullinertia="4.94111099432183e-07 1.6688612137276e-06 1.51481404273527e-06 -4.23227083308313e-07 -1.48262486568997e-09 -4.7853662270353e-10" />
+                                <geom name="R_4C2_r_2" type="mesh" mesh="R_4C2_r_2" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                <body name="R_4C2_r_22" gravcomp="1" pos="0.0399698636475034 0.0128999999999996 0.00299999999999999" euler="0 0 0">
+                                  <inertial mass="3.16362202573787E-05" pos="7.7715611723761E-16 5.05151476204446E-15 0.00173842870645385" fullinertia="9.62825528549496e-11 9.62825528549496e-11 1.44894399554417e-10 1.33910321952629e-26 -1.08152638299971e-25 -4.00987167497571e-26" />
+                                  <geom name="R_4C2_r_22" type="mesh" mesh="R_4C2_r_22" material="arm_white" friction="1 .005 .0001" pos="0 0 0" euler="0 0 0" />
+                                </body>
+                              </body>
+                            </body>
+                            <body name="R_4C2_ee_link_1" gravcomp="1" pos="0 0 0.097001" euler="0 0 0">
+                              <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                            </body>
+                            <body name="R_4C2_ee_link_4" gravcomp="1" pos="0 0 0.147469863647503" euler="0 0 0">
+                              <inertial mass="1e-4" pos="0 0 0" fullinertia="1e-08 1e-08 1e-08 0 0 0" />
+                              <site name="R_tcp" size=".004" rgba="0 0 0 0" />
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <include file="../assets/components/collision.xml" />
+  <include file="../assets/components/gripper.xml" />
+  <include file="../assets/components/position.xml" />
+  <keyframe>
+    <key name="home" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0 0.5 0 1 0 -0.4 0 0 0 0 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0 0.5 0 1 0 -0.4 0 0" />
+  </keyframe>
+</mujoco>

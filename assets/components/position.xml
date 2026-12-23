@@ -1,0 +1,20 @@
+<mujocoinclude>
+  <actuator>
+    <position name="L_joint1" joint="L_joint1" kp="1150" kv="72" ctrlrange="-3.071779 3.071779" forcerange="-9.9 9.9" />
+    <position name="L_joint2" joint="L_joint2" kp="1030" kv="66" ctrlrange="-1.850049 1.500983" forcerange="-9.9 9.9" />
+    <position name="L_joint3" joint="L_joint3" kp="680" kv="28" ctrlrange="-3.071779 3.071779" forcerange="-12.3 12.3" />
+    <position name="L_joint4" joint="L_joint4" kp="540" kv="22" ctrlrange="-2.216568 0.977384" forcerange="-12.3 12.3" />
+    <position name="L_joint5" joint="L_joint5" kp="295" kv="9" ctrlrange="-3.071779 3.071779" forcerange="-4.9 4.9" />
+    <position name="L_joint6" joint="L_joint6" kp="260" kv="7" ctrlrange="-1.082104 1.082104" forcerange="-4.9 4.9" />
+    <position name="L_joint7" joint="L_joint7" kp="210" kv="6" ctrlrange="-1.082104 1.082104" forcerange="-4.9 4.9" />
+    <position name="L_4C2_r_1_joint" joint="L_4C2_r_1_joint" kp="26" kv="0.15" ctrlrange="0 0.864" forcerange="-1 1" />
+    <position name="R_joint1" joint="R_joint1" kp="1150" kv="72" ctrlrange="-3.071779 3.071779" forcerange="-9.9 9.9" />
+    <position name="R_joint2" joint="R_joint2" kp="1030" kv="66" ctrlrange="-1.500983 1.850049" forcerange="-9.9 9.9" />
+    <position name="R_joint3" joint="R_joint3" kp="680" kv="28" ctrlrange="-3.071779 3.071779" forcerange="-12.3 12.3" />
+    <position name="R_joint4" joint="R_joint4" kp="540" kv="22" ctrlrange="-0.977384 2.216568" forcerange="-12.3 12.3" />
+    <position name="R_joint5" joint="R_joint5" kp="295" kv="9" ctrlrange="-3.071779 3.071779" forcerange="-4.9 4.9" />
+    <position name="R_joint6" joint="R_joint6" kp="260" kv="7" ctrlrange="-1.082104 1.082104" forcerange="-4.9 4.9" />
+    <position name="R_joint7" joint="R_joint7" kp="210" kv="6" ctrlrange="-1.082104 1.082104" forcerange="-4.9 4.9" />
+    <position name="R_4C2_r_1_joint" joint="R_4C2_r_1_joint" kp="26" kv="0.15" ctrlrange="0 0.864" forcerange="-1 1" />
+  </actuator>
+</mujocoinclude>

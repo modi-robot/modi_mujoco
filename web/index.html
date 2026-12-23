@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>CoArm7 · 双臂仿真实验室</title>
+<style><!--CSS--></style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke-width="5">
+      <path stroke="#ec672d" d="M24 5H9a4 4 0 0 0-4 4v15 M16 35h15a4 4 0 0 0 4-4V16"/>
+      <path stroke="#243348" d="M12 26l8-12 8 12"/>
+    </svg>
+    <strong>CoArm7</strong><span>双臂仿真实验室</span>
+  </div>
+  <nav aria-label="切换场景">
+    <button data-scene="arms" aria-pressed="true">双臂控制</button>
+    <button data-scene="reach">双臂到达</button>
+    <button data-scene="lift">方块提起</button>
+  </nav>
+  <div class="tools">
+    <button id="help" aria-label="帮助与操作说明">操作指南</button>
+    <button id="license" aria-label="开源声明">许可</button>
+  </div>
+</header>
+<main>
+  <section id="stage" aria-label="三维仿真视图">
+    <canvas id="canvas" aria-label="拖动旋转视角，滚轮缩放，右键平移"></canvas>
+    <div class="arm-label left" hidden>L</div>
+    <div class="arm-label right" hidden>R</div>
+    <div class="status"><span id="state">载入中</span><time id="clock">0.00 s</time></div>
+    <div class="cameras">
+      <button id="detail" hidden>方块特写</button>
+      <button id="camera" title="恢复相机视角 (V)">全景</button>
+    </div>
+    <div id="loading" role="status">正在加载本地物理引擎和双臂模型…</div>
+    <div class="overlay"><span id="objective"></span><b id="score" aria-live="polite"></b></div>
+    <div class="legend">拖动旋转 <i></i> 滚轮缩放 <i></i> 右键平移</div>
+  </section>
+  <aside>
+    <div class="row"><h1>关节控制</h1><span class="mode">手动</span></div>
+    <div class="select" role="group" aria-label="控制对象">
+      <button data-side="0" aria-pressed="true"><b>L</b>左臂</button>
+      <button data-side="1"><b>R</b>右臂</button>
+    </div>
+    <div class="cols"><span>关节</span><span>目标角度</span><span>实测</span></div>
+    <div id="joints"></div>
+    <div class="row grip"><h2>夹爪</h2><span id="gripValue"></span></div>
+    <div class="act">
+      <button id="open">张开</button>
+      <input type="range" id="grip" min="0" max="100" step="1" aria-label="夹爪目标闭合量">
+      <button id="close">闭合</button>
+    </div>
+    <div class="actions"><button id="reset">复位</button><button id="pause">暂停仿真</button></div>
+  </aside>
+</main>
+<footer><span id="engine">MuJoCo · WebAssembly</span><span id="metrics"></span>
+  <span class="keys">L / R 切臂　1–7 选关节　← → 微调　G 夹爪　空格 暂停</span>
+</footer>
+<dialog id="instructions">
+  <button class="dismiss">关闭</button><h2>操作指南</h2>
+  <p>拖动滑块设置目标角度。右侧显示实际关节角度。夹爪百分比表示主关节角度相对行程。接触物体或达到限位时，实测值可能与目标不同。</p>
+  <dl>
+    <dt>双臂到达 · Reach</dt><dd>两只夹爪的末端分别靠近同色目标球，距离均小于 25 mm，持续 0.5 秒。试着分别调节左右臂的 J1。</dd>
+    <dt>方块提起 · Cube Lift</dt><dd>方块起始位于左夹爪的两指之间，落在独立支架上。先闭合左爪，再缓慢减小 J1 角度。任一夹爪两指同时接触方块，并将它抬高至少 80 mm，持续 0.5 秒。</dd>
+    <dt>相机</dt><dd>拖动旋转，滚轮缩放，按住右键平移。触屏可双指平移和缩放。V 恢复全景。</dd>
+    <dt>键盘</dt><dd>L / R 切臂，1–7 选关节，← → 每次调节 1°，按住 Shift 微调 0.1°。G 开合夹爪，空格暂停或继续，Home 复位。</dd>
+  </dl>
+  <p>所有控制仅在本地物理仿真中生效。这里没有接入 ROS、实机或训练策略。切换场景将重置状态，暂停时仍能调整目标，恢复后执行。</p>
+</dialog>
+<dialog id="notices"><button class="dismiss">关闭</button><h2>开源声明</h2><pre><!--NOTICES--></pre></dialog>
+<script type="application/json" id="payload"><!--PAYLOAD--></script>
+<script type="importmap"><!--IMPORTMAP--></script>
+<script type="module"><!--JS--></script>
+</body>
+</html>

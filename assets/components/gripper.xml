@@ -1,0 +1,14 @@
+<mujocoinclude>
+  <equality>
+    <joint joint1="L_4C2_l_1_joint" joint2="L_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="L_4C2_l_3_joint" joint2="L_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="L_4C2_r_3_joint" joint2="L_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="L_4C2_l_2_joint" joint2="L_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="L_4C2_r_2_joint" joint2="L_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="R_4C2_l_1_joint" joint2="R_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="R_4C2_l_3_joint" joint2="R_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="R_4C2_r_3_joint" joint2="R_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="R_4C2_l_2_joint" joint2="R_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+    <joint joint1="R_4C2_r_2_joint" joint2="R_4C2_r_1_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".995 .999 .0001" />
+  </equality>
+</mujocoinclude>
