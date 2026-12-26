@@ -27,3 +27,4 @@ venv/
 *.mp4
 *.log
 MUJOCO_LOG.TXT
+/.ros-humble/

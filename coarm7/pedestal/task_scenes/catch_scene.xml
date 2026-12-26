@@ -1,0 +1,10 @@
+<mujoco model="CoArm7 pedestal catch">
+  <include file="../../tasks/settings.xml" />
+  <asset>
+    <model name="robot" file="../../pedestal/pedestal.xml" />
+  </asset>
+  <worldbody>
+    <attach model="robot" prefix="" />
+  </worldbody>
+  <include file="../../tasks/catch.xml" />
+</mujoco>

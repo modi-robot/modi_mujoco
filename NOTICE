@@ -1,13 +1,16 @@
-CoArm7 MuJoCo
-This distribution includes a model derived from the CoArm7 robot description,
-initial joint configuration and MoveIt SRDF provided by modi-robot:
-https://github.com/modi-robot/modi_coarm7_ros2/tree/fba297b1a6c93d362c15b6e9178fb7c95c50c48a
+MODI MuJoCo — CoArm7
+The CoArm7 meshes, inertial parameters, joint definitions, poses and collision
+filters are derived from the Apache-2.0 modi-robot/modi_coarm7_ros2 project:
+https://github.com/modi-robot/modi_coarm7_ros2/tree/817562a552e71a4c697eacb890ab088484d3415d
 
-The robot was converted to MJCF, with position actuators, gripper coupling,
-collision exclusions and per-face motor cover materials. Original mesh and
-input file hashes are recorded in assets/meshes/manifest.json.
+Changes include conversion to MJCF, actuator and coupling definitions,
+additional contact filtering, wrist cameras, per-face motor cover materials
+and separate position and effort scenes. See coarm7/assets/manifest.json
+for source versions and input hashes.
 
-The source training examples include the shared CoArm7 PPO implementation
-(agents/ball_ppo.py) and simulation fixtures (tasks/line/starts.json and
-tasks/line/demo.json) from the companion modi_coarm7_isaac_lab project.
-LeRobot, MuJoCo and PyTorch are external dependencies.
+Task objects in coarm7/tasks/ and ROS 2 bridge code in
+src/modi_mujoco/coarm7/ros_bridge.py are adapted from OpenArm MuJoCo.
+Copyright 2026 Enactic, Inc. Licensed under Apache-2.0.
+https://github.com/enactic/openarm_mujoco/tree/e7deadedb4efab16f7ae9dae0261bcefc726ae6e
+Changes include CoArm7 mounts and poses, object placement, EG2 commands,
+robot-only joint feedback, and a shared fixed-height workstation.

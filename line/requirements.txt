@@ -1,5 +1,0 @@
-# MuJoCo rollout training only. The ROS viewer has its own dependencies.
-mujoco==3.8.1
-numpy>=1.26
-scipy>=1.13
-torch==2.7.1

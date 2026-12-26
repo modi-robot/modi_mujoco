@@ -1,0 +1,42 @@
+<!--
+Copyright 2026 Enactic, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+<!-- Adapted for MODI CoArm7: remounted fixtures, retargeted welds and adjusted object positions. -->
+<mujocoinclude>
+  <worldbody>
+    <body name="stick" pos="0.34 -0.26 0.534">
+      <freejoint />
+      <geom name="stick_geom" type="box" size="0.18 0.013 0.014" rgba="0.55 0.35 0.15 1" mass="0.06" friction="1 0.01 0.001" contype="1" conaffinity="1" />
+    </body>
+    <body name="block" pos="0.59 -0.26 0.543">
+      <freejoint />
+      <geom name="block_geom" type="box" size="0.03 0.03 0.023" rgba="0.2 0.55 0.85 1" mass="0.1" friction="0.6 0.01 0.001" contype="1" conaffinity="1" />
+    </body>
+    <body name="goal" pos="0.682 -0.26 0.521">
+      <site name="goal_site" type="cylinder" size="0.05 0.001" rgba="0.2 0.8 0.3 0.4" />
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="grasp_right_stick" body1="R_4C2_base_link" body2="stick" active="false" solref="0.02 1" />
+  </equality>
+  <keyframe>
+    <key name="stick" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.7781748019 1.538873711 -1.756843386 1.769663988 -1.639719166 -0.1758362019 -0.5702710751 0 0 0 0 0 0 0.34 -0.26 0.534 1 0 0 0 0.59 -0.26 0.543 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.7781748019 1.538873711 -1.756843386 1.769663988 -1.639719166 -0.1758362019 -0.5702710751 0" />
+    <key name="push" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.7312308852 1.498515293 -1.694937518 1.582884169 -1.645125152 -0.1229240186 -0.7100915243 0 0 0 0 0 0 0.34 -0.26 0.534 1 0 0 0 0.59 -0.26 0.543 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.7312308852 1.498515293 -1.694937518 1.582884169 -1.645125152 -0.1229240186 -0.7100915243 0" />
+    <key name="finish" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.4664736316 1.469488603 -1.609899369 1.034927342 -1.638173996 -0.08517561572 -0.9975036804 0 0 0 0 0 0 0.34 -0.26 0.534 1 0 0 0 0.59 -0.26 0.543 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.4664736316 1.469488603 -1.609899369 1.034927342 -1.638173996 -0.08517561572 -0.9975036804 0" />
+    <key name="via_stick" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 1.89699888 1.73727998 -1.64829259 1.80131171 -1.62146717 -0.18682851 -0.57326905 0 0 0 0 0 0 0.34 -0.26 0.534 1 0 0 0 0.59 -0.26 0.543 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 1.89699888 1.73727998 -1.64829259 1.80131171 -1.62146717 -0.18682851 -0.57326905 0" />
+    <key name="via_push" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 2.09022795 1.55153088 -1.85863529 1.51519855 -1.60646304 -0.1162296 -0.88597718 0 0 0 0 0 0 0.34 -0.26 0.534 1 0 0 0 0.59 -0.26 0.543 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 2.09022795 1.55153088 -1.85863529 1.51519855 -1.60646304 -0.1162296 -0.88597718 0" />
+    <key name="via_finish" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 1.35129017 1.31003828 -1.60160878 1.24549986 -1.69242925 -0.13818204 -0.9754589 0 0 0 0 0 0 0.34 -0.26 0.534 1 0 0 0 0.59 -0.26 0.543 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 1.35129017 1.31003828 -1.60160878 1.24549986 -1.69242925 -0.13818204 -0.9754589 0" />
+  </keyframe>
+</mujocoinclude>

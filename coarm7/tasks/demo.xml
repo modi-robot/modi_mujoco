@@ -1,0 +1,36 @@
+<!--
+Copyright 2026 Enactic, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+<!-- Adapted for MODI CoArm7: remounted fixtures, retargeted welds and adjusted object positions. -->
+<mujocoinclude>
+  <worldbody>
+    <body name="orange_cube" pos="0.35 0.325 0.54">
+      <freejoint />
+      <geom type="box" size="0.02 0.02 0.02" rgba="1.0 0.4 0.0 1" mass="0.05" friction="1 0.5 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="black_frame" pos="0.4 0.13 0.52">
+      <geom type="box" pos="0 0 0.005" size="0.07 0.07 0.005" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="1" />
+      <geom type="box" pos="0.065 0 0.02" size="0.005 0.07 0.02" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="1" />
+      <geom type="box" pos="-0.065 0 0.02" size="0.005 0.07 0.02" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="1" />
+      <geom type="box" pos="0 0.065 0.02" size="0.06 0.005 0.02" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="1" />
+      <geom type="box" pos="0 -0.065 0.02" size="0.06 0.005 0.02" rgba="0.1 0.1 0.1 1" contype="1" conaffinity="1" />
+    </body>
+  </worldbody>
+  <keyframe>
+    <key name="cube" qpos="-0.6344828918 -1.584772949 1.967488702 -1.459169447 0.2876872594 -0.6910627411 0.5192373923 0 0 0 0 0 0 0 0.5 0 1 0 -0.4 0 0 0 0 0 0 0 0.35 0.325 0.54 1 0 0 0" ctrl="-0.6344828918 -1.584772949 1.967488702 -1.459169447 0.2876872594 -0.6910627411 0.5192373923 0 0 0.5 0 1 0 -0.4 0 0" />
+    <key name="drop" qpos="-0.6409292134 -1.541848628 1.254507536 -1.085075474 -0.3567679829 -1.082104 -0.5907004549 0 0 0 0 0 0 0 0.5 0 1 0 -0.4 0 0 0 0 0 0 0 0.35 0.325 0.54 1 0 0 0" ctrl="-0.6409292134 -1.541848628 1.254507536 -1.085075474 -0.3567679829 -1.082104 -0.5907004549 0 0 0.5 0 1 0 -0.4 0 0" />
+    <key name="via_cube" qpos="-1.49492489 -1.45739708 1.71983909 -1.37396461 0.33562752 -0.71172091 0.56959516 0 0 0 0 0 0 0 0.5 0 1 0 -0.4 0 0 0 0 0 0 0 0.35 0.325 0.54 1 0 0 0" ctrl="-1.49492489 -1.45739708 1.71983909 -1.37396461 0.33562752 -0.71172091 0.56959516 0 0 0.5 0 1 0 -0.4 0 0" />
+  </keyframe>
+</mujocoinclude>

@@ -1,0 +1,32 @@
+<mujocoinclude>
+  <!-- Fixed workstation. The front is open for access. -->
+  <default>
+    <default class="rail">
+      <geom type="box" group="1" rgba=".19 .27 .35 1"/>
+    </default>
+    <default class="guard">
+      <geom type="box" group="1" contype="0" conaffinity="0" rgba=".28 .72 .86 .105"/>
+    </default>
+  </default>
+  <worldbody>
+    <body name="cell_frame">
+      <geom name="sheet" type="box" size=".365 .54 .001" pos=".495 0 .5191" rgba=".83 .87 .9 1" group="1" contype="0" conaffinity="0"/>
+      <geom class="rail" size=".02 .02 .72" pos="-.21 -.83 .72"/>
+      <geom class="rail" size=".02 .02 .72" pos="-.21 .83 .72"/>
+      <geom class="rail" size=".02 .02 .72" pos=".89 -.83 .72"/>
+      <geom class="rail" size=".02 .02 .72" pos=".89 .83 .72"/>
+      <geom class="rail" size=".02 .81 .02" pos="-.21 0 1.42"/>
+      <geom class="rail" size=".02 .81 .02" pos=".89 0 1.42"/>
+      <geom class="rail" size=".53 .02 .02" pos=".34 -.83 1.42"/>
+      <geom class="rail" size=".53 .02 .02" pos=".34 .83 1.42"/>
+      <geom class="rail" size=".02 .81 .02" pos="-.21 0 .50"/>
+      <geom class="rail" size=".53 .02 .02" pos=".34 -.83 .50"/>
+      <geom class="rail" size=".53 .02 .02" pos=".34 .83 .50"/>
+      <geom class="guard" name="cell_back" size=".005 .81 .44" pos="-.21 0 .96"/>
+      <geom class="guard" name="cell_left" size=".53 .005 .44" pos=".34 .83 .96"/>
+      <geom class="guard" name="cell_right" size=".53 .005 .44" pos=".34 -.83 .96"/>
+      <geom type="box" size=".018 .32 .009" pos=".89 0 1.39" rgba=".18 .78 .86 1" group="1"/>
+      <camera name="cell_head" pos="-.13 0 1.34" xyaxes="0 -1 0 .82 0 .58" fovy="78"/>
+    </body>
+  </worldbody>
+</mujocoinclude>

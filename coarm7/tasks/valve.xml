@@ -1,0 +1,41 @@
+<!--
+Copyright 2026 Enactic, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+<!-- Adapted for MODI CoArm7: remounted fixtures, retargeted welds and adjusted object positions. -->
+<mujocoinclude>
+  <default>
+    <default class="fixture">
+      <geom contype="1" conaffinity="1" friction="1 0.01 0.01" />
+    </default>
+  </default>
+  <worldbody>
+    <body name="valve_base" pos="0.3 0.1 0.52">
+      <geom name="valve_pipe" class="fixture" type="cylinder" size="0.015 0.0275" pos="0 0 0.0275" rgba="0.4 0.4 0.45 1" />
+      <body name="valve" pos="0 0 0.065">
+        <joint name="valve_turn" type="hinge" axis="0 0 1" range="-3.0 3.0" damping="0.5" frictionloss="0.05" />
+        <geom name="valve_hub" type="cylinder" fromto="0 0 -0.006 0 0 0.006" size="0.014" mass="0.05" rgba="0.3 0.3 0.35 1" contype="1" conaffinity="1" />
+        <geom name="valve_lever" type="box" size="0.035 0.008 0.006" pos="0.035 0 0" mass="0.05" rgba="0.7 0.2 0.2 1" contype="1" conaffinity="1" />
+        <geom name="valve_grip" type="cylinder" fromto="0.062 0 -0.02 0.062 0 0.02" size="0.007" mass="0.02" rgba="0.2 0.2 0.22 1" contype="1" conaffinity="1" />
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="grasp_right_valve" body1="R_4C2_base_link" body2="valve" active="false" solref="0.02 1" />
+    <weld name="grasp_left_valve" body1="L_4C2_base_link" body2="valve" active="false" solref="0.02 1" />
+  </equality>
+  <keyframe>
+    <key name="valve" qpos="-0.7857390738 -1.837216064 1.509863063 -1.292788213 -0.4572191862 -1.025896976 -0.2509794114 0 0 0 0 0 0 0 0.5 0 1 0 -0.4 0 0 0 0 0 0 0 0" ctrl="-0.7857390738 -1.837216064 1.509863063 -1.292788213 -0.4572191862 -1.025896976 -0.2509794114 0 0 0.5 0 1 0 -0.4 0 0" />
+  </keyframe>
+</mujocoinclude>

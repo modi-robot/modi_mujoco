@@ -1,0 +1,55 @@
+<mujocoinclude>
+  <!--由 tools/build_mjcf.py 生成，几何参数请在 coarm7_description 修改。-->
+  <compiler angle="radian" eulerseq="XYZ" inertiafromgeom="false" fusestatic="false" meshdir="../assets" />
+  <option timestep="0.001" integrator="implicitfast" gravity="0 0 -9.81" impratio="30" iterations="80" tolerance="1e-10" cone="elliptic" />
+  <asset>
+    <mesh name="base_link" file="meshes/base_link.STL" scale="1 1 1" />
+    <mesh name="L_base_link" file="meshes/L_base_link.STL" scale="1 1 1" />
+    <mesh name="L_Link1" file="meshes/L_Link1.STL" scale="1 1 1" />
+    <mesh name="L_Link2" file="meshes/L_Link2.obj" scale="1 1 1" />
+    <mesh name="L_Link3" file="meshes/L_Link3.STL" scale="1 1 1" />
+    <mesh name="L_Link4" file="meshes/L_Link4.obj" scale="1 1 1" />
+    <mesh name="L_Link5" file="meshes/L_Link5.STL" scale="1 1 1" />
+    <mesh name="L_Link6" file="meshes/L_Link6.obj" scale="1 1 1" />
+    <mesh name="L_Link7" file="meshes/L_Link7.obj" scale="1 1 1" />
+    <mesh name="L_Link8" file="meshes/L_Link8.STL" scale="1 1 1" />
+    <mesh name="L_4C2_base_link" file="meshes/L_4C2_base_link.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_1" file="meshes/L_4C2_l_1.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_3" file="meshes/L_4C2_l_3.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_4" file="meshes/L_4C2_l_4.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_1" file="meshes/L_4C2_r_1.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_3" file="meshes/L_4C2_r_3.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_4" file="meshes/L_4C2_r_4.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_2_base" file="meshes/L_4C2_l_2_base.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_2" file="meshes/L_4C2_l_2.STL" scale="1 1 1" />
+    <mesh name="L_4C2_l_22" file="meshes/L_4C2_l_22.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_2_base" file="meshes/L_4C2_r_2_base.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_2" file="meshes/L_4C2_r_2.STL" scale="1 1 1" />
+    <mesh name="L_4C2_r_22" file="meshes/L_4C2_r_22.STL" scale="1 1 1" />
+    <mesh name="R_base_link" file="meshes/R_base_link.STL" scale="1 1 1" />
+    <mesh name="R_Link1" file="meshes/R_Link1.STL" scale="1 1 1" />
+    <mesh name="R_Link2" file="meshes/R_Link2.obj" scale="1 1 1" />
+    <mesh name="R_Link3" file="meshes/R_Link3.STL" scale="1 1 1" />
+    <mesh name="R_Link4" file="meshes/R_Link4.obj" scale="1 1 1" />
+    <mesh name="R_Link5" file="meshes/R_Link5.STL" scale="1 1 1" />
+    <mesh name="R_Link6" file="meshes/R_Link6.obj" scale="1 1 1" />
+    <mesh name="R_Link7" file="meshes/R_Link7.obj" scale="1 1 1" />
+    <mesh name="R_Link8" file="meshes/R_Link8.STL" scale="1 1 1" />
+    <mesh name="R_4C2_base_link" file="meshes/R_4C2_base_link.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_1" file="meshes/R_4C2_l_1.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_3" file="meshes/R_4C2_l_3.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_4" file="meshes/R_4C2_l_4.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_1" file="meshes/R_4C2_r_1.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_3" file="meshes/R_4C2_r_3.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_4" file="meshes/R_4C2_r_4.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_2_base" file="meshes/R_4C2_l_2_base.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_2" file="meshes/R_4C2_l_2.STL" scale="1 1 1" />
+    <mesh name="R_4C2_l_22" file="meshes/R_4C2_l_22.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_2_base" file="meshes/R_4C2_r_2_base.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_2" file="meshes/R_4C2_r_2.STL" scale="1 1 1" />
+    <mesh name="R_4C2_r_22" file="meshes/R_4C2_r_22.STL" scale="1 1 1" />
+    <texture name="cap_finish" type="2d" builtin="checker" rgb2=".90 .90 .90" rgb1=".05 .05 .05" width="32" height="32" />
+    <material name="arm_white" rgba=".90 .90 .90 1" specular=".22" shininess=".52" />
+    <material name="arm_caps" texture="cap_finish" rgba="1 1 1 1" specular=".13" shininess=".42" />
+  </asset>
+</mujocoinclude>

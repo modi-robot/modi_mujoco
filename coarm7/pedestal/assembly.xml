@@ -1,0 +1,17 @@
+<mujocoinclude>
+  <include file="../components/bimanual_common.xml" />
+  <worldbody>
+    <body name="coarm7_root" gravcomp="0">
+      <body name="base_link" gravcomp="0" pos="0 0 0" euler="0 0 0">
+        <inertial mass="9.9244" pos="8.7116E-07 4.6267E-07 0.28378" fullinertia="0.27317 0.24494 0.096423 -6.34309999937317e-08 -1.2392e-10 -5.3598e-11" />
+        <geom name="base_link" type="mesh" mesh="base_link" group="3" rgba=".3 .8 .6 .55" friction="1 .005 .0001" pos="0 0 0" euler="0 0 -1.5707963267948966" />
+        <geom name="base_link_visual" type="mesh" mesh="base_link" group="2" contype="0" conaffinity="0" pos="0 0 0" euler="0 0 -1.5707963267948966" material="arm_white" />
+        <include file="../components/left_arm.xml" />
+        <include file="../components/right_arm.xml" />
+      </body>
+    </body>
+    <site name="arm_origin" pos="0 0 .81" size=".005" rgba="0 0 0 0" />
+  </worldbody>
+  <include file="../components/collision.xml" />
+  <include file="../components/constraints.xml" />
+</mujocoinclude>
