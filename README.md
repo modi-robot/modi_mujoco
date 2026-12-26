@@ -1,15 +1,46 @@
-# MODI MuJoCo · CoArm7
+<p align="center">
+  <img src="docs/images/modi.png" alt="墨的智能 MODI" width="300">
+</p>
+
+<h1 align="center">CoArm7 MuJoCo</h1>
+
+<p align="center">
+  基于 MuJoCo 的 CoArm7 双臂与夹爪物理仿真
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-v0.1.0-2f80ed" alt="Version v0.1.0">
+  <img src="https://img.shields.io/badge/Platform-Linux-fcc624?logo=linux&amp;logoColor=black" alt="Platform Linux">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-5c6bc0?logo=python&amp;logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/MuJoCo-3.8.1%2B-22314e" alt="MuJoCo 3.8.1+">
+  <img src="https://img.shields.io/badge/Scenes-17%20Tasks-0082c9" alt="Scenes 17 Tasks">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-2e7d32" alt="License Apache 2.0">
+</p>
+
+<p align="center">
+  <a href="#快速开始"><strong>快速开始</strong></a>
+  ·
+  <a href="#场景与关键帧"><strong>场景与关键帧</strong></a>
+  ·
+  <a href="#python-抓取示例"><strong>Python 抓取示例</strong></a>
+  ·
+  <a href="#控制接口"><strong>控制接口</strong></a>
+  ·
+  <a href="#ros-2"><strong>ROS 2</strong></a>
+  ·
+  <a href="#常见问题"><strong>常见问题</strong></a>
+</p>
+
+---
 
 MODI CoArm7 双臂机器人的 MuJoCo 仿真模型。用原生查看器调试两条七轴机械臂和 EG2 4CX 双夹爪，用 Python 验证接触与抓取，也可以通过 ROS 2 话题控制仿真。
-
-[快速开始](#快速开始) · [场景与关键帧](#场景与关键帧) · [Python 抓取示例](#python-抓取示例) · [控制接口](#控制接口) · [ROS 2](#ros-2) · [测试与模型更新](#测试与模型更新) · [常见问题](#常见问题) · [许可](#许可)
 
 | 固定立柱 · Pedestal | 工作站 · Cell |
 |:---:|:---:|
 | [![CoArm7 双臂处于 Home 姿态](media/coarm7.png)](coarm7/pedestal/pedestal.xml) | [![左夹爪对准橙色方块，旁边是黑色放置框](media/cell.png)](coarm7/cell/task_scenes/demo.xml) |
 | 检查关节、夹爪和力矩响应 | 调试桌面抓取、装配和工具操作 |
 
-**4 个基础场景 · 17 个任务场景 · Python 3.10+ · MuJoCo 3.8.1+ · [Apache 2.0](LICENSE)**
+提供 **4 个基础场景** 和 **17 个任务场景**，支持位置控制和力矩控制。
 
 MJCF、网格和关键帧随 Python 包分发。基础仿真只依赖 MuJoCo 和 NumPy，无需 ROS 2、真机驱动或其他仓库。
 
