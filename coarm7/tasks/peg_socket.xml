@@ -1,0 +1,42 @@
+<!--
+Copyright 2026 Enactic, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+<!-- Adapted for MODI CoArm7: remounted fixtures, retargeted welds and adjusted object positions. -->
+<mujocoinclude>
+  <worldbody>
+    <body name="peg" pos="0.35 -0.16 0.565">
+      <joint name="peg_free" type="free" />
+      <geom name="peg_geom" type="cylinder" size="0.014 0.045" rgba="0.15 0.3 0.85 1" mass="0.05" friction="2.0 0.1 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="socket" pos="0.36 -0.32 0.52">
+      <geom name="socket_0" type="box" size="0.012 0.005 0.025" pos="0.025 0 0.025" euler="0 0 1.5708" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_1" type="box" size="0.012 0.005 0.025" pos="0.01768 0.01768 0.025" euler="0 0 2.3562" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_2" type="box" size="0.012 0.005 0.025" pos="0 0.025 0.025" euler="0 0 3.1416" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_3" type="box" size="0.012 0.005 0.025" pos="-0.01768 0.01768 0.025" euler="0 0 3.9270" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_4" type="box" size="0.012 0.005 0.025" pos="-0.025 0 0.025" euler="0 0 4.7124" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_5" type="box" size="0.012 0.005 0.025" pos="-0.01768 -0.01768 0.025" euler="0 0 5.4978" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_6" type="box" size="0.012 0.005 0.025" pos="0 -0.025 0.025" euler="0 0 0" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="socket_7" type="box" size="0.012 0.005 0.025" pos="0.01768 -0.01768 0.025" euler="0 0 0.7854" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <site name="socket_center" pos="0 0 0.05" size="0.004" rgba="0.9 0.2 0.2 0.6" />
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="grasp_right_peg" body1="R_4C2_base_link" body2="peg" active="false" solref="0.02 1" />
+  </equality>
+  <keyframe>
+    <key name="peg" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.8007891713 1.83734161 -1.6577907 1.442647568 0.2070740389 0.9457726313 -0.08464416023 0 0 0 0 0 0 0.35 -0.16 0.565 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.8007891713 1.83734161 -1.6577907 1.442647568 0.2070740389 0.9457726313 -0.08464416023 0" />
+    <key name="insert" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.8105714743 1.627461321 -1.969584867 1.309206132 -0.4659069381 0.9930015969 -0.7191338668 0 0 0 0 0 0 0.35 -0.16 0.565 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.8105714743 1.627461321 -1.969584867 1.309206132 -0.4659069381 0.9930015969 -0.7191338668 0" />
+  </keyframe>
+</mujocoinclude>

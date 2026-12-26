@@ -1,0 +1,15 @@
+<mujocoinclude>
+  <compiler angle="radian"/>
+  <option timestep=".001" integrator="implicitfast" cone="elliptic" impratio="30" iterations="80" tolerance="1e-10"/>
+  <statistic center=".3 0 .57" extent="2.16"/>
+  <visual>
+    <global azimuth="150" elevation="-26" fovy="34" offwidth="1280" offheight="800"/>
+    <quality shadowsize="2048" offsamples="2"/>
+    <headlight ambient=".34 .36 .4" diffuse=".32 .35 .4" specular=".2 .2 .2"/>
+    <map znear=".005" zfar="24"/>
+  </visual>
+  <worldbody>
+    <camera name="top" pos=".45 0 1.44" xyaxes="0 1 0 -1 0 0" fovy="61"/>
+    <camera name="workbench" pos="1.48 -.68 1.14" xyaxes=".54 .84 0 -.4 .26 1" fovy="49"/>
+  </worldbody>
+</mujocoinclude>

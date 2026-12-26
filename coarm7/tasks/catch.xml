@@ -1,0 +1,33 @@
+<!--
+Copyright 2026 Enactic, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+<!-- Adapted for MODI CoArm7: remounted fixtures, retargeted welds and adjusted object positions. -->
+<mujocoinclude>
+  <worldbody>
+    <body name="ball" pos="0.94 -0.3 0.48">
+      <freejoint />
+      <geom name="ball_geom" type="sphere" size=".03" rgba="0.95 0.55 0.1 1" mass="0.05" friction="1 0.05 0.01" contype="1" conaffinity="1" />
+    </body>
+    <camera name="catchcam" pos="1.6 -1.3 1.4" xyaxes="0.7 0.7 0 -0.25 0.25 0.94" />
+    <camera name="ballcam0" pos="1.00 -1.50 1.25" fovy="58" xyaxes="0.9762 0.2169 -0.0000 -0.0386 0.1737 0.9841" />
+    <camera name="ballcam1" pos="1.00 1.20 1.25" fovy="58" xyaxes="-0.9762 0.2169 0.0000 -0.0386 -0.1737 0.9841" />
+  </worldbody>
+  <equality>
+    <weld name="grasp_right_ball" body1="R_4C2_base_link" body2="ball" active="false" solref="0.02 1" />
+  </equality>
+  <keyframe>
+    <key name="catch_ready" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.554356876 0.3691440516 -0.2044360288 2.216463389 3.07173515 0.937359275 -1.082010079 0 0 0 0 0 0 0.94 -0.3 0.48 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.554356876 0.3691440516 -0.2044360288 2.216463389 3.07173515 0.937359275 -1.082010079 0" qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.7 0 2.476405 0 0 0" />
+  </keyframe>
+</mujocoinclude>

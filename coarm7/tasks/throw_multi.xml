@@ -1,0 +1,101 @@
+<!--
+Copyright 2026 Enactic, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+<!-- Adapted for MODI CoArm7: remounted fixtures, retargeted welds and adjusted object positions. -->
+<mujocoinclude>
+  <worldbody>
+    <body name="table" pos="0.33 -0.3 0.48">
+      <geom name="table_top" type="box" size=".16 .145 .04" rgba="0.82 0.71 0.55 1" friction="1 0.005 0.0001" contype="1" conaffinity="1" />
+      <geom type="box" size=".055 .055 .22" pos="0 0 -.26" rgba=".23 .3 .38 1" />
+    </body>
+    <body name="ball_orange" pos="0.24 -0.35 0.55">
+      <freejoint />
+      <geom name="ball_orange_geom" type="sphere" size="0.03" rgba="0.95 0.5 0.1 1" mass="0.04" friction="2.0 0.1 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="ball_red" pos="0.33 -0.36 0.55">
+      <freejoint />
+      <geom name="ball_red_geom" type="sphere" size="0.03" rgba="0.85 0.15 0.15 1" mass="0.04" friction="2.0 0.1 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="ball_green" pos="0.42 -0.35 0.55">
+      <freejoint />
+      <geom name="ball_green_geom" type="sphere" size="0.03" rgba="0.15 0.7 0.2 1" mass="0.04" friction="2.0 0.1 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="ball_blue" pos="0.27 -0.24 0.55">
+      <freejoint />
+      <geom name="ball_blue_geom" type="sphere" size="0.03" rgba="0.15 0.3 0.85 1" mass="0.04" friction="2.0 0.1 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="ball_purple" pos="0.39 -0.24 0.55">
+      <freejoint />
+      <geom name="ball_purple_geom" type="sphere" size="0.03" rgba="0.6 0.2 0.8 1" mass="0.04" friction="2.0 0.1 0.01" contype="1" conaffinity="1" />
+    </body>
+    <body name="bin0" pos="0.78 -0.35 0">
+      <geom name="bin0_floor" type="box" size="0.06 0.06 0.01" pos="0 0 0.01" rgba="0.95 0.5 0.1 0.7" contype="1" conaffinity="1" />
+      <geom name="bin0_n" type="box" size="0.06 0.01 0.06" pos="0 0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin0_s" type="box" size="0.06 0.01 0.06" pos="0 -0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin0_e" type="box" size="0.01 0.06 0.06" pos="0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin0_w" type="box" size="0.01 0.06 0.06" pos="-0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+    </body>
+    <body name="bin1" pos="0.78 -0.175 0">
+      <geom name="bin1_floor" type="box" size="0.06 0.06 0.01" pos="0 0 0.01" rgba="0.85 0.15 0.15 0.7" contype="1" conaffinity="1" />
+      <geom name="bin1_n" type="box" size="0.06 0.01 0.06" pos="0 0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin1_s" type="box" size="0.06 0.01 0.06" pos="0 -0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin1_e" type="box" size="0.01 0.06 0.06" pos="0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin1_w" type="box" size="0.01 0.06 0.06" pos="-0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+    </body>
+    <body name="bin2" pos="0.78 0 0">
+      <geom name="bin2_floor" type="box" size="0.06 0.06 0.01" pos="0 0 0.01" rgba="0.15 0.7 0.2 0.7" contype="1" conaffinity="1" />
+      <geom name="bin2_n" type="box" size="0.06 0.01 0.06" pos="0 0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin2_s" type="box" size="0.06 0.01 0.06" pos="0 -0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin2_e" type="box" size="0.01 0.06 0.06" pos="0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin2_w" type="box" size="0.01 0.06 0.06" pos="-0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+    </body>
+    <body name="bin3" pos="0.78 0.175 0">
+      <geom name="bin3_floor" type="box" size="0.06 0.06 0.01" pos="0 0 0.01" rgba="0.15 0.3 0.85 0.7" contype="1" conaffinity="1" />
+      <geom name="bin3_n" type="box" size="0.06 0.01 0.06" pos="0 0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin3_s" type="box" size="0.06 0.01 0.06" pos="0 -0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin3_e" type="box" size="0.01 0.06 0.06" pos="0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin3_w" type="box" size="0.01 0.06 0.06" pos="-0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+    </body>
+    <body name="bin4" pos="0.78 0.35 0">
+      <geom name="bin4_floor" type="box" size="0.06 0.06 0.01" pos="0 0 0.01" rgba="0.6 0.2 0.8 0.7" contype="1" conaffinity="1" />
+      <geom name="bin4_n" type="box" size="0.06 0.01 0.06" pos="0 0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin4_s" type="box" size="0.06 0.01 0.06" pos="0 -0.06 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin4_e" type="box" size="0.01 0.06 0.06" pos="0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+      <geom name="bin4_w" type="box" size="0.01 0.06 0.06" pos="-0.06 0 0.07" rgba="0.5 0.5 0.55 1" contype="1" conaffinity="1" />
+    </body>
+    <camera name="frontcam" pos="0.7 -1.4 1.0" xyaxes="1 0 0 0 0.4 1" fovy="55" />
+  </worldbody>
+  <equality>
+    <weld name="grasp_right_orange" body1="R_4C2_base_link" body2="ball_orange" active="false" solref="0.02 1" />
+    <weld name="grasp_right_red" body1="R_4C2_base_link" body2="ball_red" active="false" solref="0.02 1" />
+    <weld name="grasp_right_green" body1="R_4C2_base_link" body2="ball_green" active="false" solref="0.02 1" />
+    <weld name="grasp_right_blue" body1="R_4C2_base_link" body2="ball_blue" active="false" solref="0.02 1" />
+    <weld name="grasp_right_purple" body1="R_4C2_base_link" body2="ball_purple" active="false" solref="0.02 1" />
+  </equality>
+  <keyframe>
+    <key name="orange" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.9031166688 1.488024846 -2.068803042 1.994538394 -0.4655869312 0.3606286822 -0.4416605112 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.9031166688 1.488024846 -2.068803042 1.994538394 -0.4655869312 0.3606286822 -0.4416605112 0" />
+    <key name="throw_ready" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.9031166688 1.488024846 -2.068803042 1.994538394 -0.4655869312 0.3606286822 -0.4416605112 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.9031166688 1.488024846 -2.068803042 1.994538394 -0.4655869312 0.3606286822 -0.4416605112 0" />
+    <key name="red" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.697762797 1.499209475 -2.01079026 1.522270035 -0.4136570976 0.6364976087 -0.5609446413 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.697762797 1.499209475 -2.01079026 1.522270035 -0.4136570976 0.6364976087 -0.5609446413 0" />
+    <key name="green" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.4245034514 1.512228808 -1.989400028 0.909866924 -0.4076811469 0.9942622232 -0.7122373587 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.4245034514 1.512228808 -1.989400028 0.909866924 -0.4076811469 0.9942622232 -0.7122373587 0" />
+    <key name="blue" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.896045157 1.803471929 -1.813375259 1.952638085 -0.05548616015 0.5340301417 -0.359502136 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.896045157 1.803471929 -1.813375259 1.952638085 -0.05548616015 0.5340301417 -0.359502136 0" />
+    <key name="purple" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.5785092786 1.785293047 -1.928817819 1.233303378 -0.0423988768 0.949341926 -0.448760438 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.5785092786 1.785293047 -1.928817819 1.233303378 -0.0423988768 0.949341926 -0.448760438 0" />
+    <key name="via_orange" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 2.01524998 1.60874912 -2.05400979 2.06890064 -0.47646479 0.45837878 -0.45509174 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 2.01524998 1.60874912 -2.05400979 2.06890064 -0.47646479 0.45837878 -0.45509174 0" />
+    <key name="via_throw_ready" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 1.95259095 1.3729058 -2.40613016 2.07361216 -0.54250241 0.31369815 -0.49774765 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 1.95259095 1.3729058 -2.40613016 2.07361216 -0.54250241 0.31369815 -0.49774765 0" />
+    <key name="via_red" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 1.28510018 1.27372231 -2.04031553 1.45615345 -0.26588288 0.50190895 -0.34808115 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 1.28510018 1.27372231 -2.04031553 1.45615345 -0.26588288 0.50190895 -0.34808115 0" />
+    <key name="via_green" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.74239942 1.42064571 -1.88462625 0.95707044 -0.60237829 0.9603429 -0.77108788 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.74239942 1.42064571 -1.88462625 0.95707044 -0.60237829 0.9603429 -0.77108788 0" />
+    <key name="via_blue" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 1.82576391 1.77305929 -1.88359067 2.03086672 -0.12437397 0.53776469 -0.54734458 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 1.82576391 1.77305929 -1.88359067 2.03086672 -0.12437397 0.53776469 -0.54734458 0" />
+    <key name="via_purple" qpos="0 -0.5 0 -1 0 0.4 0 0 0 0 0 0 0 0.98002962 1.850049 -1.90525368 1.48467529 0.01638511 1.00829164 -0.52459252 0 0 0 0 0 0 0.24 -0.35 0.55 1 0 0 0 0.33 -0.36 0.55 1 0 0 0 0.42 -0.35 0.55 1 0 0 0 0.27 -0.24 0.55 1 0 0 0 0.39 -0.24 0.55 1 0 0 0" ctrl="0 -0.5 0 -1 0 0.4 0 0 0.98002962 1.850049 -1.90525368 1.48467529 0.01638511 1.00829164 -0.52459252 0" />
+  </keyframe>
+</mujocoinclude>

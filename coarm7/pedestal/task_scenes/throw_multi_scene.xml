@@ -1,0 +1,10 @@
+<mujoco model="CoArm7 pedestal throw_multi">
+  <include file="../../tasks/settings.xml" />
+  <asset>
+    <model name="robot" file="../../pedestal/pedestal.xml" />
+  </asset>
+  <worldbody>
+    <attach model="robot" prefix="" />
+  </worldbody>
+  <include file="../../tasks/throw_multi.xml" />
+</mujoco>

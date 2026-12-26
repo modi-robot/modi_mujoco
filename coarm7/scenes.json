@@ -1,0 +1,26 @@
+{
+  "default": "pedestal/pedestal.xml",
+  "scenes": [
+    "bimanual/bimanual.xml",
+    "pedestal/pedestal.xml",
+    "pedestal/pedestal_effort.xml",
+    "cell/cell.xml",
+    "pedestal/task_scenes/articulated_scene.xml",
+    "cell/task_scenes/articulated_cell_scene.xml",
+    "pedestal/task_scenes/balance_scene.xml",
+    "pedestal/task_scenes/bottle_scene.xml",
+    "cell/task_scenes/bottle_cell_scene.xml",
+    "pedestal/task_scenes/catch_scene.xml",
+    "pedestal/task_scenes/move_puck_scene.xml",
+    "cell/task_scenes/move_puck_cell_scene.xml",
+    "pedestal/task_scenes/peg_socket_scene.xml",
+    "cell/task_scenes/peg_socket_cell_scene.xml",
+    "pedestal/task_scenes/throw_multi_scene.xml",
+    "pedestal/task_scenes/throw_scene.xml",
+    "pedestal/task_scenes/tool_scene.xml",
+    "cell/task_scenes/tool_cell_scene.xml",
+    "pedestal/task_scenes/valve_scene.xml",
+    "cell/task_scenes/valve_cell_scene.xml",
+    "cell/task_scenes/demo.xml"
+  ]
+}

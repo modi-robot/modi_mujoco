@@ -1,0 +1,12 @@
+<mujocoinclude>
+  <worldbody>
+    <body name="table" pos=".495 0 .5">
+      <geom name="table_top" type="box" size=".365 .54 .02" rgba=".71 .55 .38 1" friction="1 .005 .0001"/>
+      <geom type="box" size=".36 .535 .016" pos="0 0 -.036" rgba=".15 .22 .29 1"/>
+      <geom type="box" size=".022 .022 .228" pos="-.32 -.48 -.272" rgba=".22 .29 .35 1"/>
+      <geom type="box" size=".022 .022 .228" pos="-.32 .48 -.272" rgba=".22 .29 .35 1"/>
+      <geom type="box" size=".022 .022 .228" pos=".32 -.48 -.272" rgba=".22 .29 .35 1"/>
+      <geom type="box" size=".022 .022 .228" pos=".32 .48 -.272" rgba=".22 .29 .35 1"/>
+    </body>
+  </worldbody>
+</mujocoinclude>

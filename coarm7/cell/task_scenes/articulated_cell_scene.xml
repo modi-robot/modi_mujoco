@@ -1,0 +1,12 @@
+<mujoco model="CoArm7 cell articulated">
+  <include file="../../tasks/settings.xml" />
+  <asset>
+    <model name="robot" file="../../pedestal/pedestal.xml" />
+  </asset>
+  <worldbody>
+    <attach model="robot" prefix="" />
+  </worldbody>
+  <include file="../../tasks/table.xml" />
+  <include file="../../cell/assembly.xml" />
+  <include file="../../tasks/articulated.xml" />
+</mujoco>

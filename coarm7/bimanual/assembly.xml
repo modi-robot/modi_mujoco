@@ -1,0 +1,14 @@
+<mujocoinclude>
+  <include file="../components/bimanual_common.xml" />
+  <worldbody>
+    <body name="coarm7_root" gravcomp="0">
+      <body name="base_link" gravcomp="0" pos="0 0 0" euler="0 0 0">
+        <include file="../components/left_arm.xml" />
+        <include file="../components/right_arm.xml" />
+      </body>
+    </body>
+    <site name="arm_origin" pos="0 0 .81" size=".005" rgba="0 0 0 0" />
+  </worldbody>
+  <include file="../components/collision.xml" />
+  <include file="../components/constraints.xml" />
+</mujocoinclude>
